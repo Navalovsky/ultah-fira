@@ -76,12 +76,12 @@ const config = {
   // lalu isi "src" dengan nama filenya, contoh: "/photos/1.jpg"
   // Kalau src dikosongkan (""), akan tampil placeholder gradient yang tetap estetik.
   photos: [
-    { src: "", caption: "Waktu itu..." },
-    { src: "", caption: "Momen favoritku" },
-    { src: "", caption: "Liburan kita" },
-    { src: "", caption: "Random tapi berkesan" },
-    { src: "", caption: "Senyum terbaikmu" },
-    { src: "", caption: "Selalu ingin diulang" },
+    { src: "/photos/waktu itu.jpeg", caption: "Waktu itu..." },
+    { src: "/photos/favorit.jpeg", caption: "Momen favoritku" },
+    { src: "/photos/liburan.jpeg", caption: "Liburan kita" },
+    { src: "/photos/random.jpeg", caption: "Random tapi berkesan" },
+    { src: "/photos/senyum.jpeg", caption: "Senyum terbaikmu" },
+    { src: "/photos/ingin diulang.jpeg", caption: "Selalu ingin diulang" },
   ],
 
   // Judul amplop / tombol untuk membuka surat
